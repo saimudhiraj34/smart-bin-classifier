@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+numpy
+ultralytics
+pyttsx3
+ultralytics
+opencv-python
+pandas
+matplotlib
+tkinter-tooltip
